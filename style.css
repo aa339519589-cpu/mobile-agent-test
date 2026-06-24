@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 50px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  max-width: 400px;
+  width: 90%;
+}
+
+h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.status {
+  font-size: 16px;
+  color: #888;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.timer {
+  font-size: 72px;
+  font-weight: bold;
+  color: #333;
+  margin: 20px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.controls button {
+  padding: 10px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+#startBtn {
+  background: #4CAF50;
+  color: white;
+}
+
+#startBtn:hover {
+  background: #43a047;
+}
+
+#pauseBtn {
+  background: #ff9800;
+  color: white;
+}
+
+#pauseBtn:hover {
+  background: #f57c00;
+}
+
+#resetBtn {
+  background: #f44336;
+  color: white;
+}
+
+#resetBtn:hover {
+  background: #e53935;
+}
+
+.controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.info {
+  color: #666;
+  font-size: 14px;
+}
